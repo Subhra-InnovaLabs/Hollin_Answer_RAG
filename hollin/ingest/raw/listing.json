@@ -1,0 +1,98 @@
+{
+ "help-centre/web-repair-collection.html": {
+  "id": "web-repair-collection",
+  "type": "faq",
+  "title": "Courier collection for repairs",
+  "updated": "2026-05-12",
+  "permissions": [
+   "Everyone"
+  ]
+ },
+ "manuals/c70-user-guide.md": {
+  "id": "guide-c70",
+  "type": "manual",
+  "title": "C70 Coffee Machine: User Guide",
+  "updated": "2026-02-15",
+  "products": [
+   "C70"
+  ],
+  "permissions": [
+   "Everyone"
+  ]
+ },
+ "manuals/p9-quick-start.pdf": {
+  "id": "pdf-p9-guide",
+  "type": "manual",
+  "title": "P9 Air Purifier: Quick-Start Guide (PDF, page 2)",
+  "updated": "2026-07-07",
+  "products": [
+   "P9"
+  ],
+  "first_page": 2,
+  "permissions": [
+   "Everyone"
+  ]
+ },
+ "manuals/p9-scanned.pdf": {
+  "id": "pdf-p9-scan",
+  "type": "manual",
+  "title": "P9 Air Purifier: scanned guide",
+  "updated": "2026-07-07",
+  "products": [
+   "P9"
+  ],
+  "permissions": [
+   "Everyone"
+  ]
+ },
+ "parts-shop/parts.csv": {
+  "id": "parts-price-list",
+  "type": "policy",
+  "title": "Spare parts price list",
+  "updated": "2026-04-20",
+  "permissions": [
+   "Everyone"
+  ]
+ },
+ "partner-portal/calder-pump-thread.eml": {
+  "id": "eml-calder-pump",
+  "type": "partner",
+  "title": "Email: Calder Fix pump claim (case 30533)",
+  "updated": "2026-09-30",
+  "products": [
+   "X300"
+  ],
+  "permissions": [
+   "Calder Fix",
+   "Hollin staff"
+  ]
+ },
+ "partner-portal/claim-photo.heic": {
+  "id": "claim-photo",
+  "type": "partner",
+  "title": "Photo attached to case 30533",
+  "updated": "2026-09-29",
+  "permissions": [
+   "Calder Fix",
+   "Hollin staff"
+  ]
+ },
+ "finance-share/int-parts-cost.txt": {
+  "id": "int-parts-cost",
+  "type": "internal",
+  "title": "Parts cost prices (internal)",
+  "updated": "2026-08-01",
+  "permissions": [
+   "Finance team"
+  ]
+ },
+ "finance-share/wsh-cost-notes.txt": {
+  "id": "wsh-cost-notes",
+  "type": "internal",
+  "title": "Workshop cost notes",
+  "updated": "2026-10-07",
+  "permissions": [
+   "Workshop leads"
+  ]
+ }
+}
